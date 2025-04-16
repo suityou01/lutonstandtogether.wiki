@@ -1,4 +1,4 @@
 # Welcome to the lutonstandtogether wiki!
 
 ## Table of contents
-### 1. [Editing Wordpress](wiki/editingwordpress)
+### 1. wiki/Editing-Wordpress[Editing Wordpress]
